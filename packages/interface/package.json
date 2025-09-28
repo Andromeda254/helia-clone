@@ -75,9 +75,9 @@
     "build": "aegir build"
   },
   "dependencies": {
-    "@libp2p/interface": "^2.2.1",
+    "@libp2p/interface": "^3.0.0",
     "@multiformats/dns": "^1.0.6",
-    "@multiformats/multiaddr": "^12.4.0",
+    "@multiformats/multiaddr": "^13.0.1",
     "interface-blockstore": "^5.3.1",
     "interface-datastore": "^8.3.1",
     "interface-store": "^6.0.2",

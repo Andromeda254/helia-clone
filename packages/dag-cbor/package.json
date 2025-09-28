@@ -57,7 +57,7 @@
   "dependencies": {
     "@helia/interface": "^5.4.0",
     "@ipld/dag-cbor": "^9.2.2",
-    "@libp2p/interface": "^2.2.1",
+    "@libp2p/interface": "^3.0.0",
     "interface-blockstore": "^5.3.1",
     "multiformats": "^13.3.1",
     "progress-events": "^1.0.1"
