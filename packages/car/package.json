@@ -80,7 +80,7 @@
     "it-foreach": "^2.1.2",
     "it-length": "^3.0.7",
     "it-to-buffer": "^4.0.7",
-    "sinon": "^20.0.0"
+    "sinon": "^21.0.0"
   },
   "sideEffects": false
 }
