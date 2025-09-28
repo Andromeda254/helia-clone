@@ -100,7 +100,7 @@
     "it-protobuf-stream": "^2.0.2",
     "p-event": "^6.0.1",
     "p-retry": "^6.2.1",
-    "p-wait-for": "^5.0.2",
+    "p-wait-for": "^6.0.0",
     "protons": "^7.6.0",
     "sinon": "^20.0.0",
     "sinon-ts": "^2.0.0"
