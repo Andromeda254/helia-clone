@@ -99,7 +99,7 @@
     "it-pair": "^2.0.6",
     "it-protobuf-stream": "^2.0.2",
     "p-event": "^6.0.1",
-    "p-retry": "^6.2.1",
+    "p-retry": "^7.0.0",
     "p-wait-for": "^5.0.2",
     "protons": "^7.6.0",
     "sinon": "^20.0.0",
