@@ -69,7 +69,7 @@
     "cborg": "^4.2.6",
     "interface-blockstore": "^5.3.1",
     "interface-datastore": "^8.3.1",
-    "interface-store": "^6.0.2",
+    "interface-store": "^7.0.1",
     "it-drain": "^3.0.7",
     "it-filter": "^3.1.1",
     "it-foreach": "^2.1.1",
