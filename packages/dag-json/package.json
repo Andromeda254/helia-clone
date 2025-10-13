@@ -56,14 +56,14 @@
   "dependencies": {
     "@helia/interface": "^5.4.0",
     "@ipld/dag-json": "^10.2.3",
-    "@libp2p/interface": "^2.2.1",
-    "interface-blockstore": "^5.3.1",
+    "@libp2p/interface": "^3.0.2",
+    "interface-blockstore": "^6.0.1",
     "multiformats": "^13.3.1",
     "progress-events": "^1.0.1"
   },
   "devDependencies": {
     "aegir": "^47.0.7",
-    "blockstore-core": "^5.0.2"
+    "blockstore-core": "^6.1.1"
   },
   "sideEffects": false
 }
