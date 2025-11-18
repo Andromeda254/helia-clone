@@ -90,7 +90,7 @@
     "@libp2p/crypto": "^5.0.7",
     "@libp2p/interface-compliance-tests": "^6.1.11",
     "@libp2p/peer-id": "^5.0.8",
-    "@types/sinon": "^17.0.3",
+    "@types/sinon": "^21.0.0",
     "aegir": "^47.0.7",
     "blockstore-core": "^5.0.2",
     "delay": "^6.0.0",
